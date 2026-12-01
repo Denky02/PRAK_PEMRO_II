@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+
+<TableView fx:id="tblMhs" prefHeight="300.0" prefWidth="400.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/27.0.1.1" fx:controller="application.SampleController">
+
+    <columns>
+        <TableColumn fx:id="colNim" prefWidth="150.0" text="NIM" />
+        <TableColumn fx:id="colNama" prefWidth="200.0" text="Nama" />
+    </columns>
+
+</TableView>
